@@ -155,6 +155,7 @@ Bachelor of Technology in Computer Science and Engineering
 - TASK – Web Development, Java, Python and Django
 - BE10x – AI Tools Workshop
 - InAmigos Foundation – AI Prompt Engineering Internship
+- NIT Warangal – Supervised Learning: The Math Behind the Intelligence (MICA-2026, December 2026)
 
 ---
 
